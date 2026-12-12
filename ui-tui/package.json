@@ -25,7 +25,7 @@
     "unicode-animations": "^1.0.3"
   },
   "devDependencies": {
-    "@babel/cli": "^7.28.6",
+    "@babel/cli": "^8.1.7",
     "@babel/core": "^7.29.0",
     "@babel/plugin-syntax-jsx": "^7.28.6",
     "@eslint/js": "^9",
